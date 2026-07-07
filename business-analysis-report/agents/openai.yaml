@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Analysis Report"
+  short_description: "Turn business topics into executable reports"
+  default_prompt: "Use $business-analysis-report to turn this business topic into an executable analysis report."

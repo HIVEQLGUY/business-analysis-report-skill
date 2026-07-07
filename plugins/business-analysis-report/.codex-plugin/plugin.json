@@ -1,0 +1,18 @@
+{
+  "name": "business-analysis-report",
+  "version": "0.1.0",
+  "description": "Turn vague business topics into executable, evidence-aware business analysis reports.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Business Analysis Report",
+    "shortDescription": "Generate decision-ready business analysis reports.",
+    "longDescription": "Business Analysis Report helps clarify business analysis goals, build reference baselines, identify anomalies and opportunities, validate hypotheses with evidence tiers, derive actions from root causes, define effect tracking, and capture data gaps.",
+    "developerName": "HIVEQLGUY",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $business-analysis-report to turn this business topic into an executable analysis report."
+  }
+}
